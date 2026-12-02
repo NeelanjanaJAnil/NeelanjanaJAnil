@@ -41,7 +41,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>🧠 Research & Engineering</h4>
-      <p>Building physics-informed neural models, vision pipelines, hardware-coupled ML systems, and graph-based routing algorithms grounded in mathematical rigour.</p>
+      <p>Building physics-informed neural models, vision pipelines, hardware-coupled ML systems, and multi-agent simulations grounded in mathematical rigour.</p>
     </td>
     <td width="50%" valign="top">
       <h4>📣 Leadership & Documentation</h4>
@@ -61,7 +61,7 @@
 | **✦ Kolam Pattern Parser & Vector Equation Engine** | Replaced autoregressive decoders with candidate lattice edge classification (**99.94% baseline F1**, **82.0% CNN F1**) and deterministic graph traversal; achieved **100% lossless path recovery** across 600 designs with a **2.9x parameter reduction** via $V_1$ dihedral symmetry | `Python` `PyTorch` `OpenCV` `SciPy` `Streamlit` |
 | **✦ SIVA: System Identification & Physics-Informed GAN** | Engineered a cantilever beam rig with an MPU6050 accelerometer and Arduino paired with a differentiable SDOF decay GAN; identified modal frequency and damping with **<5.0% error** on unseen mass loads alongside 2,000-sample Bayesian posterior uncertainty quantification | `PyTorch` `MATLAB` `Arduino` `C++` |
 | **✦ Physics-Informed Neural Networks for Dynamic Systems** | Implemented a PyTorch PINN embedding 2nd-order damped harmonic oscillator ODE residuals ($m\ddot{x} + c\dot{x} + kx = 0$) via automatic differentiation to recover continuous-time trajectories under $\sigma = 0.05$ noise where polynomial regression diverged | `Python` `PyTorch` `NumPy` `Matplotlib` |
-| **✦ Public Transit Routing System** | Graph-based multi-modal pathfinder computing shortest and optimal routes alongside real-time bus and train schedule availability | `Java` `Data Structures` `Graph Algorithms` |
+| **✦ Boid Swarm Simulation** | Agent-based flocking simulation implementing separation, alignment, and cohesion rules to model decentralised swarm dynamics, emergent collective behaviour, and multi-agent interactions without a central controller | `Python` `Multi-Agent Systems` `Computational Modelling` |
 
 <br>
 
