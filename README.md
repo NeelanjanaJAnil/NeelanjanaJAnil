@@ -26,7 +26,7 @@
 
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"> About Me
 
-<img align="right" width="290" src="https://media.giphy.com/media/l0HlRnAWXxn0MhKLK/giphy.gif" alt="Cosmic Aesthetic" />
+<img align="right" width="290" src="https://media.giphy.com/media/bGgsc5mWoryfgKBx1u/giphy.gif" alt="Developer Aesthetic" />
 
 - 🎓 **B.Tech in Artificial Intelligence & Data Science** at *Amrita Vishwa Vidyapeetham, Coimbatore* (2025 – 2029)
 - 🔬 **Focus Areas:** Machine learning, computer vision, mathematical modelling, system identification, and explainable AI
