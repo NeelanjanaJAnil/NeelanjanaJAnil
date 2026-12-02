@@ -30,8 +30,8 @@
 
 - 🎓 **2nd-Year B.Tech in AI & Data Science** at *Amrita Vishwa Vidyapeetham, Coimbatore* (Class of 2029)
 - 🔬 **What I build:** Physics-informed neural networks, computer vision pipelines, hardware-coupled ML systems, and graph-based routing engines
-- 🏛️ **Where I lead:** **Co-Head of Clarion** (English Writing Wing, *Srishti*) & **Content Lead at IEEE Computer Society** — turning complex ideas into engaging campus events and editorial releases
-- ✍️ **Beyond the code:** I write reflective essays & poetry, have trained in **Carnatic vocal music** for 8 years, sketch K-drama-inspired doodles, and love exploring how math and art collide
+- 🏛️ **Where I lead:** **Co-Head of Clarion** (English Writing Wing, *Srishti*) & **Content Lead at IEEE Computer Society**: turning complex ideas into engaging campus events and editorial releases
+- ✍️ **Beyond the code:** I'm someone who finds stories in ideas, asks too many questions, and is always curious about how things connect. I love exploring the space between technology, research, creativity, and everything that makes us human.
 - ⚡ **Motto:** *"I don't want to know everything. I just never want to stop wondering."*
 
 <br clear="right"/>
