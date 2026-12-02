@@ -15,7 +15,6 @@
   <a href="mailto:neelanjanananma@gmail.com">
     <img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=NeelanjanaJAnil&style=for-the-badge&color=1D4ED8&label=VIEWS" alt="Profile Views" />
   <img src="https://img.shields.io/badge/CGPA-8.51%20%2F%2010.0-38BDF8?style=for-the-badge" alt="CGPA" />
 </p>
 
@@ -78,11 +77,4 @@
 ### 📊 GitHub Telemetry
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NeelanjanaJAnil&show_icons=true&theme=onedark&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=NeelanjanaJAnil&theme=onedark&hide_border=true&background=0D1117&ring=38BDF8&fire=60A5FA&currStreakLabel=38BDF8" alt="GitHub Streak" />
-  <br><br>
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=NeelanjanaJAnil&bg_color=0D1117&color=93C5FD&line=38BDF8&point=E0F2FE&area=true&area_color=0284C7&hide_border=true" alt="Contribution Graph" />
-  <br><br>
-  <!-- Custom Animated Motto Card -->
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=4500&pause=10000&color=7DD3FC&center=true&vCenter=true&width=820&height=55&lines=%22I+don't+want+to+know+everything.+I+just+never+want+to+stop+wondering.%22" alt="Motto" />
-</div>
+  <img height="165" src="
