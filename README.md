@@ -31,7 +31,8 @@
 - 🎓 **B.Tech in Artificial Intelligence & Data Science** at *Amrita Vishwa Vidyapeetham, Coimbatore* (2025 – 2029)
 - 🔬 **Focus Areas:** Machine learning, computer vision, mathematical modelling, system identification, and explainable AI
 - 🏛️ **Campus Leadership:** **Co-Head at Clarion** (English Writing Wing, *Srishti Literary Club*) & **Content Lead at IEEE Computer Society**
-- ✍️ **Communication:** Translating complex technical and research concepts into clear documentation, editorial releases, and engaging student programmes
+- ✍️ **What Drives Me:** Translating complex technical ideas into clear documentation, editorial releases, and engaging student programmes
+- 🤝 **Open to Collaborating On:** Scientific ML, physics-informed modelling, open-source tooling, and campus tech/literary events
 
 <br clear="right"/>
 
@@ -82,5 +83,6 @@
   <br><br>
   <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=NeelanjanaJAnil&bg_color=0D1117&color=93C5FD&line=38BDF8&point=E0F2FE&area=true&area_color=0284C7&hide_border=true" alt="Contribution Graph" />
   <br><br>
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
+  <!-- Custom Animated Motto Card -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=4500&pause=10000&color=7DD3FC&center=true&vCenter=true&width=820&height=55&lines=%22I+don't+want+to+know+everything.+I+just+never+want+to+stop+wondering.%22" alt="Motto" />
 </div>
