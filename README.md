@@ -1,7 +1,5 @@
 <div align="center">
 
-<!-- Custom Self-Drawing Kolam Header -->
-<img src="./kolam-banner.svg" width="100%" alt="Animated Kolam Lattice" />
 
 <!-- Animated Blue Name Header -->
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=800&size=36&duration=3000&pause=10000&color=38BDF8&center=true&vCenter=true&width=800&height=65&lines=%E2%9C%A6+Neelanjana+J+Anil+%E2%9C%A6" alt="Neelanjana J Anil" />
