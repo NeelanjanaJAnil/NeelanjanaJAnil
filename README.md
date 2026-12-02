@@ -26,7 +26,7 @@
 
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26"> About Me
 
-<img align="right" width="290" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding" />
+<img align="right" width="290" src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Blue Neural Data" />
 
 - 🎓 **B.Tech in Artificial Intelligence & Data Science** at *Amrita Vishwa Vidyapeetham, Coimbatore* (2025 – 2029)
 - 🔬 **Focus Areas:** Machine learning, computer vision, mathematical modelling, system identification, and explainable AI
