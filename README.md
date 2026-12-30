@@ -4,7 +4,7 @@
 <!-- Animated Blue Name Header -->
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=800&size=36&duration=3000&pause=10000&color=38BDF8&center=true&vCenter=true&width=800&height=65&lines=%E2%9C%A6+Neelanjana+J+Anil+%E2%9C%A6" alt="Neelanjana J Anil" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2400&pause=1100&color=93C5FD&center=true&vCenter=true&width=800&height=40&lines=B.Tech+AI+%26+Data+Science+%7C+Amrita+Vishwa+Vidyapeetham;Machine+Learning+%C2%B7+Mathematical+Modelling+%C2%B7+Systems;Co-Head+%40+Clarion+(Srishti)+%7C+Content+Lead+%40+IEEE+CS" alt="Animated Tagline" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&duration=2400&pause=1100&color=93C5FD&center=true&vCenter=true&width=800&height=40&lines=B.Tech+AI+%26+Data+Science+%7C+Amrita+Vishwa+Vidyapeetham;Machine+Learning+%C2%B7+Mathematical+Modelling+%C2%B7+Systems;Co-Head+%40+Clarion+(Srishti)+%7C+Non-Tech+VP+%40+INIT+%7C+Content+Lead+%40+IEEE+CS" alt="Animated Tagline" />
 
 <br>
 
@@ -16,7 +16,7 @@
   <a href="mailto:neelanjanananma@gmail.com">
     <img src="https://img.shields.io/badge/Email-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/CGPA-8.51%20%2F%2010.0-38BDF8?style=for-the-badge" alt="CGPA" />
+  <img src="https://img.shields.io/badge/CGPA-8.42%20%2F%2010.0-38BDF8?style=for-the-badge" alt="CGPA" />
 </p>
 
 <!-- Animated Neon Divider -->
@@ -30,7 +30,7 @@
 
 - 🎓 **B.Tech in Artificial Intelligence & Data Science** at *Amrita Vishwa Vidyapeetham, Coimbatore* (2025 – 2029)
 - 🔬 **Focus Areas:** Machine learning, computer vision, mathematical modelling, system identification, and explainable AI
-- 🏛️ **Campus Leadership:** **Co-Head at Clarion** (English Writing Wing, *Srishti Literary Club*) & **Content Lead at IEEE Computer Society**
+- 🏛️ **Campus Leadership:** **Co-Head at Clarion** (English Writing Wing, *Srishti Literary Club*), **Non-Tech VP at INIT Club** & **Content Lead at IEEE Computer Society**
 - ✍️ **What Drives Me:** Translating complex technical ideas into clear documentation, editorial releases, and engaging student programmes
 - 🤝 **Open to Collaborating On:** Scientific ML, physics-informed modelling, open-source tooling, and campus tech/literary events
 
